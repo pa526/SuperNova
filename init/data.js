@@ -361,7 +361,7 @@ const sampleListings = [
     price: 4000,
     location: "Aspen",
     country: "United States",
-    category: "camping",
+    category: "trending",
   },
   {
     title: "Secluded Beach House in Costa Rica",
@@ -374,7 +374,7 @@ const sampleListings = [
     price: 1800,
     location: "Costa Rica",
     country: "Costa Rica",
-    category: "pool",
+    category: "trending",
   },
 ];
 
